@@ -47,7 +47,7 @@ Hands-on Wireshark packet-capture investigation of the **"Lucky Turkey"** traffi
 - **What I did:** Filtered with `http.request`, selected the initial `POST` to `93.152.209.36/fakeurl.htm`, and expanded the HTTP layer and hex/ASCII pane.
 - **Why I did it:** Legitimate remote-administration tools (like NetSupport Manager) are frequently abused as RATs. Confirming `User-Agent: NetSupport Manager/1.3`, `CMD=POLL`, and cleartext HTTP over port `443` separates true C2 from benign browsing.
 
-![NetSupport RAT Traffic Analysis](Assets/Turkey-Traffic-Analysis.png)
+
 
 ### 5. Infection Start Time & Cadence
 - **What I did:** Sorted by the **Time** column in the `http.request` view and located the earliest `POST` beacon to `93.152.209.36` at `2026-11-10 13:22:07.728744`, then verified repeating follow-up beacons (`24678`, `24682`, `24845`, …).
