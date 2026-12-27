@@ -2,6 +2,8 @@
 
 Hands-on Wireshark packet-capture investigation of the **"Lucky Turkey"** traffic analysis exercise (`2026-11-10-traffic-analysis-exercise.pcap`). The goal of this lab was to independently verify infection indicators, map host/user identity across network protocols, document the NetSupport RAT command-and-control (C2) start time, and build a repeatable forensic workflow rather than relying on assumptions.
 
+![NetSupport RAT Traffic Analysis](Assets/Turkey-Traffic-Analysis.png)
+
 ## Executive Summary
 
 | Forensic Field | Verified Value | Primary Source / Protocol |
